@@ -3,7 +3,8 @@
   "version": "1.0.1",
   "description": "Frostbyte — professional FFmpeg video compression",
   "main": "./out/main/index.js",
-  "author": "Frostbyte",
+  "author": "Dushmantha Amarasinghe",
+  "license": "GPL-3.0-only",
   "homepage": "https://dushmantha-amarasinghe.github.io/frostbyte/",
   "scripts": {
     "format": "prettier --write .",
