@@ -139,6 +139,7 @@ npm install          # install dependencies
 npm run dev          # start dev server (Electron + Vite HMR)
 npm run build:win    # build NSIS installer → dist/Frostbyte-Setup-x.x.x.exe
 npm run typecheck    # run TypeScript type checks
+npm test             # run the unit tests
 ```
 
 ---
@@ -160,9 +161,9 @@ npm run typecheck    # run TypeScript type checks
 
 ## License
 
-MIT — free to use, modify, and distribute.
+MIT — free to use, modify, and distribute. See [LICENSE](LICENSE).
 
-Bundled FFmpeg binaries are licensed under the **GPL v2+**. See [ffmpeg.org/legal](https://ffmpeg.org/legal.html).
+Bundled FFmpeg binaries are licensed under the **GPL v2+**, see [THIRD-PARTY.md](THIRD-PARTY.md) and [ffmpeg.org/legal](https://ffmpeg.org/legal.html).
 
 ---
 
